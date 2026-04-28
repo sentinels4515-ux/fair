@@ -1,0 +1,9 @@
+fastapi==0.109.2
+uvicorn==0.27.1
+pydantic==2.6.1
+fairlearn==0.10.0
+aif360==0.6.1
+pandas==2.2.0
+scikit-learn==1.4.0
+PyJWT==2.8.0
+python-multipart==0.0.9

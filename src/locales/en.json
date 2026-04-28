@@ -1,0 +1,189 @@
+{
+  "nav": {
+    "title": "FairSight AI"
+  },
+  "sidebar": {
+    "visualizer": "3D Visualizer",
+    "dashboard": "Analysis",
+    "simulation": "Simulation",
+    "synthetic": "Synthetic Data",
+    "api": "API Integration",
+    "passport": "Model Passport",
+    "subscription": "Subscription & Billing",
+    "trism": "TRiSM Hub",
+    "settings": "Settings"
+  },
+  "orchestration": {
+    "title": "Data Orchestration",
+    "subtitle": "Map your dataset columns to the fairness intelligence engine.",
+    "analyzing": "Analyzing columns...",
+    "auto_config": "Auto Configure For Me",
+    "initialize": "Initialize Audit",
+    "target": {
+      "title": "Target (Ground Truth)",
+      "desc": "This is what your AI is attempting to predict."
+    },
+    "prediction": {
+      "title": "Model Prediction",
+      "desc": "This is your model's output (if available in dataset)."
+    },
+    "sensitive": {
+      "title": "Sensitive Attributes",
+      "desc": "These attributes can introduce societal bias."
+    },
+    "recommended": "Recommended based on data analysis",
+    "warning": "This may not be a valid selection based on our analysis (e.g., too many unique values or unrelated data type).",
+    "insights": {
+      "title": "Smart Setup Insights",
+      "no_target": "No target column selected.",
+      "no_prediction": "No model prediction selected.",
+      "no_sensitive": "No sensitive attributes selected.",
+      "target_ok": "Target column mapped.",
+      "prediction_ok": "Prediction column mapped.",
+      "sensitive_ok": "Sensitive attributes mapped.",
+      "unselected_sensitive": "Detected potential sensitive feature:",
+      "ready": "All systems go. Ready for audit."
+    }
+  },
+  "dashboard": {
+    "top_header": {
+      "ai_active": "AI Analysis Active",
+      "awaiting": "Awaiting Dataset",
+      "visualizer_btn": "Cinematic 3D Visualizer",
+      "new_scan": "New Scan",
+      "export_report": "Export Report"
+    },
+    "visualizer": {
+      "title": "Cinematic Fairness Visualizer",
+      "subtitle": "Watch as FairSight algorithms detect and neutralize systemic bias in real-time."
+    },
+    "initialize": {
+      "title": "Initialize Audit",
+      "subtitle": "Upload dataset or model predictions",
+      "analyze_btn": "Analyze Data",
+      "try_sample": "Or try standard demographic dataset",
+      "extracting": "Extracting Schema...",
+      "analyzing": "Analyzing Intelligence"
+    },
+    "summary": {
+      "title": "Executive Summary",
+      "status_good": "Your AI model is generally fair and balanced, meeting standard compliance thresholds.",
+      "status_medium": "Your AI model shows moderate bias that requires attention before widespread deployment.",
+      "status_critical": "CRITICAL: Your AI model is exhibiting severe bias and is currently unsafe for deployment.",
+      "risk_detected": "The system detected a",
+      "ethical_risk": "ethical risk level.",
+      "primary_driver": "The primary driver of this bias is the model's heavy reliance on",
+      "driver_desc_1": "This single factor is contributing",
+      "driver_desc_2": "% of the model's total bias, leading to a",
+      "driver_desc_3": "% disparity in favorable outcomes across different demographic groups.",
+      "next_steps": "Next Steps:",
+      "simulate_fixes": "Simulate Fixes",
+      "simulate_desc": "module to apply our AI-recommended interventions. These interventions can recover fairness with minimal impact on overall accuracy."
+    },
+    "metrics": {
+      "primary_metric": "Primary Metric",
+      "simulated_gain": "Simulated Gain",
+      "bias_insights": "Bias Detection Insights",
+      "risk_indicator": "Ethical Risk Indicator",
+      "risk": "Risk",
+      "demographic_parity": "Demographic Parity",
+      "disparity_desc": "28% disparity in favorable outcomes.",
+      "disparate_impact": "Disparate Impact",
+      "equalized_odds": "Equalized Odds",
+      "root_cause": "Root Cause Analyzer",
+      "algorithms_rely": "Algorithms heavily rely on",
+      "contributes": ". It contributes",
+      "total_bias": "% of the total model bias.",
+      "open_studio": "Open Studio"
+    },
+    "fix_engine": {
+      "title": "Fix Engine",
+      "proj_fairness": "Proj. Fairness",
+      "proj_accuracy": "Proj. Accuracy",
+      "simulate_btn": "Simulate Fix"
+    }
+  },
+  "simulation": {
+    "title": "Fix Simulation Engine",
+    "current_benchmark": "Current Benchmark",
+    "overall_fairness": "Overall Fairness",
+    "model_accuracy": "Model Accuracy",
+    "projected_benchmark": "Projected Benchmark",
+    "optimized": "Optimized",
+    "projected_fairness": "Projected Fairness",
+    "projected_accuracy": "Projected Accuracy",
+    "apply_optimization": "Apply Fairness Optimization",
+    "level": "Level",
+    "apply_best_fix": "Apply Best Fix",
+    "favor_accuracy": "Favor Accuracy",
+    "balanced": "Balanced",
+    "favor_fairness": "Favor Fairness"
+  },
+  "synthetic": {
+    "title": "Synthetic Data Studio",
+    "generate_title": "Generate Balanced Dataset",
+    "generate_desc": "Use our internal generative model to create synthetic minority samples, correcting the demographic imbalance highlighted in the Root Cause Analysis.",
+    "generating": "Generating...",
+    "generate_btn": "Generate Data",
+    "original_dist": "Original Distribution",
+    "target_dist": "Target Distribution",
+    "synthesizing": "Synthesizing Samples...",
+    "class_a": "Class A",
+    "class_b": "Class B",
+    "class_c": "Class C"
+  },
+  "passport": {
+    "title": "AI Fairness Passport",
+    "historical_trajectory": "Historical Audit Trajectory",
+    "fairness_improved": "Fairness improved by +14% since last version",
+    "release_payload": "Release Payload",
+    "accuracy_validation": "Accuracy Validation"
+  },
+  "trism": {
+    "title": "TRiSM Command Center",
+    "subtitle": "Trust, Risk, and Security Management for Generative Inference",
+    "regulatory_autopilot": "Regulatory Auto-Pilot Active",
+    "eu_ai_act": "EU AI Act (Annex IV)",
+    "compliant": "Compliant",
+    "disparate_impact": "Disparate Impact > 0.8",
+    "india_dpdp": "India DPDP Act",
+    "masked": "Masked",
+    "laplace_noise": "Laplace Noise Injection (ε=1.2)",
+    "agent_guardrails": "Agent Guardrails (MCP)",
+    "intercepting": "Intercepting",
+    "redis_pubsub": "Redis PubSub Active"
+  },
+  "api": {
+    "title": "API Access Terminal",
+    "comment_send": "Send dataset to FairSight Backend for automated grading",
+    "generate_key": "Generate API Key"
+  },
+  "subscription": {
+    "title": "Plans & Pricing",
+    "subtitle": "Choose the right plan to manage and audit AI fairness at scale.",
+    "monthly": "Monthly",
+    "yearly": "Yearly",
+    "save": "Save 20%",
+    "current_plan": "Current Plan",
+    "upgrade": "Upgrade to ",
+    "contact_sales": "Contact Sales",
+    "starter": {
+      "name": "Starter",
+      "price": "$49",
+      "desc": "Perfect for small teams and solo developers.",
+      "features": ["10 AI Audits/month", "Basic Bias Insights", "PDF Export"]
+    },
+    "pro": {
+      "name": "Professional",
+      "price": "$199",
+      "desc": "Advanced features for serious AI compliance.",
+      "features": ["Unlimited Audits", "Root Cause Analyzer", "Fix Simulation Engine", "API Access", "Priority Support"]
+    },
+    "enterprise": {
+      "name": "Enterprise",
+      "price": "Custom",
+      "desc": "Full-scale governance for large organizations.",
+      "features": ["Dedicated TRiSM Hub", "Custom SLA", "On-Premise Deployment", "Synthetic Data Generation"]
+    }
+  }
+}
